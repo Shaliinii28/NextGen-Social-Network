@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from flask import Flask, jsonify, redirect,render_template,request,session,flash,url_for
 from model import Post, db, User, User_Search
 from flask_bcrypt import Bcrypt
